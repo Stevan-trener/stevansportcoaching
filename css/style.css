@@ -811,6 +811,7 @@ p:last-child { margin-bottom: 0; }
 
 /* Kontakt */
 .kanaele b { color: var(--weiss); font-weight: 600; }
+.kanaele small { display: block; margin-top: 0.25rem; font-weight: 400; color: #9fb4c5; font-size: 0.85rem; line-height: 1.4; }
 .abschnitt:not(.abschnitt--tief) .kanaele b { color: var(--tiefe); }
 .feld small { font-weight: 400; color: var(--grau); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
