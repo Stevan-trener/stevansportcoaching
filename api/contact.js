@@ -7,7 +7,6 @@ const PROGRAMME = {
   personal: "Personal Training",
   gymnastik: "Gymnastik & Koordination",
   wellness: "Wellness- / Entspannungsmassage",
-  mobil: "Mobile Massage (bei Ihnen zu Hause)",
   sonstiges: "Sonstiges",
 };
 
@@ -20,7 +19,6 @@ const PROGRAMME_SR = {
   personal: "Individualni sportski trening",
   gymnastik: "Gimnastika i koordinacija",
   wellness: "Wellness / relaksaciona masaža",
-  mobil: "Mobilna masaža (kod vas kući)",
   sonstiges: "Ostalo",
 };
 
