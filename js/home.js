@@ -166,19 +166,35 @@
   if (ruhig || !window.gsap || !window.ScrollTrigger) return;
   gsap.registerPlugin(ScrollTrigger);
 
-  gsap.utils.toArray(".ani-auf").forEach(function (el) {
-    gsap.from(el, { y: 40, opacity: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 85%" } });
-  });
-  gsap.from(".kachel", { y: 30, opacity: 0, duration: 0.7, ease: "power2.out", stagger: 0.06, scrollTrigger: { trigger: ".kacheln", start: "top 85%" } });
-  gsap.from(".ueber__bild img", { y: 30, opacity: 0, duration: 1, ease: "power2.out", scrollTrigger: { trigger: ".ueber", start: "top 80%" } });
-  gsap.from(".haken li", { x: -30, opacity: 0, duration: 0.6, stagger: 0.08, ease: "power3.out", scrollTrigger: { trigger: ".haken", start: "top 85%" } });
-  var lt = gsap.timeline({ scrollTrigger: { trigger: ".schritte", start: "top 80%" } });
-  lt.from(".schritte__linie i", { scaleX: 0, scaleY: 0, duration: 1.2, ease: "power2.inOut" })
-    .from(".schritt__nr", { scale: 0, duration: 0.6, stagger: 0.3, ease: "back.out(2)" }, 0)
-    .from(".schritt > span:last-child", { y: 12, opacity: 0, duration: 0.5, stagger: 0.3 }, 0.2);
-  gsap.from(".ani-form", { y: 60, opacity: 0, rotate: 1.5, duration: 1.1, ease: "power3.out", scrollTrigger: { trigger: ".kontakt", start: "top 75%" } });
-  gsap.from(".frage", { y: 24, opacity: 0, duration: 0.6, stagger: 0.07, ease: "power3.out", scrollTrigger: { trigger: ".faq", start: "top 85%" } });
-  gsap.from(".fuss .leine", { scaleX: 0, duration: 1.4, ease: "power3.inOut", scrollTrigger: { trigger: ".fuss", start: "top 95%" } });
+  if (document.querySelector(".ani-auf")) {
+    gsap.utils.toArray(".ani-auf").forEach(function (el) {
+      gsap.from(el, { y: 40, opacity: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 85%" } });
+    });
+  }
+  if (document.querySelector(".kacheln")) {
+    gsap.from(".kachel", { y: 30, opacity: 0, duration: 0.7, ease: "power2.out", stagger: 0.06, scrollTrigger: { trigger: ".kacheln", start: "top 85%" } });
+  }
+  if (document.querySelector(".ueber")) {
+    gsap.from(".ueber__bild img", { y: 30, opacity: 0, duration: 1, ease: "power2.out", scrollTrigger: { trigger: ".ueber", start: "top 80%" } });
+  }
+  if (document.querySelector(".haken")) {
+    gsap.from(".haken li", { x: -30, opacity: 0, duration: 0.6, stagger: 0.08, ease: "power3.out", scrollTrigger: { trigger: ".haken", start: "top 85%" } });
+  }
+  if (document.querySelector(".schritte")) {
+    var lt = gsap.timeline({ scrollTrigger: { trigger: ".schritte", start: "top 80%" } });
+    lt.from(".schritte__linie i", { scaleX: 0, scaleY: 0, duration: 1.2, ease: "power2.inOut" })
+      .from(".schritt__nr", { scale: 0, duration: 0.6, stagger: 0.3, ease: "back.out(2)" }, 0)
+      .from(".schritt > span:last-child", { y: 12, opacity: 0, duration: 0.5, stagger: 0.3 }, 0.2);
+  }
+  if (document.querySelector(".kontakt")) {
+    gsap.from(".ani-form", { y: 60, opacity: 0, rotate: 1.5, duration: 1.1, ease: "power3.out", scrollTrigger: { trigger: ".kontakt", start: "top 75%" } });
+  }
+  if (document.querySelector(".faq")) {
+    gsap.from(".frage", { y: 24, opacity: 0, duration: 0.6, stagger: 0.07, ease: "power3.out", scrollTrigger: { trigger: ".faq", start: "top 85%" } });
+  }
+  if (document.querySelector(".fuss .leine")) {
+    gsap.from(".fuss .leine", { scaleX: 0, duration: 1.4, ease: "power3.inOut", scrollTrigger: { trigger: ".fuss", start: "top 95%" } });
+  }
 
   document.querySelectorAll("[data-zahl]").forEach(function (el) {
     var ziel = +el.dataset.zahl;
