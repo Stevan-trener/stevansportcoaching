@@ -328,3 +328,11 @@ h2 .leicht { display: block; font-weight: 500; font-stretch: 85%; color: var(--g
   body { padding-bottom: 84px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Brotkrümel im Footer: auf allen Seiten gleich (in home.css UND style.css einfügen) */
+.fuss__brot { padding-block: 1.1rem; border-top: 1px solid rgba(255,255,255,.1); }
+.fuss__brot .brot { display: flex; flex-wrap: wrap; gap: 6px 8px; list-style: none; margin: 0; padding: 0; font-size: .88rem; color: #8ea3b5; }
+.fuss__brot .brot li + li::before { content: "›"; margin-right: 8px; color: var(--wasser, #2cc4cb); }
+.fuss__brot .brot a { color: #d3e0ea; text-decoration: none; }
+.fuss__brot .brot a:hover { color: #fff; text-decoration: underline; }
+.fuss__brot + .fuss__unten { border-top: 0; padding-top: .4rem; }

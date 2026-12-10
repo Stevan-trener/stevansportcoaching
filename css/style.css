@@ -831,3 +831,11 @@ p:last-child { margin-bottom: 0; }
 
 /* Erster Abschnitt nach dem Hero: weniger Weiß, damit unter dem ersten Bildschirm keine leere Fläche bleibt */
 .hero + .abschnitt { padding-top: clamp(2.5rem, 5vw, 4rem); }
+
+/* Brotkrümel im Footer: auf allen Seiten gleich (in home.css UND style.css einfügen) */
+.fuss__brot { padding-block: 1.1rem; border-top: 1px solid rgba(255,255,255,.1); }
+.fuss__brot .brot { display: flex; flex-wrap: wrap; gap: 6px 8px; list-style: none; margin: 0; padding: 0; font-size: .88rem; color: #8ea3b5; }
+.fuss__brot .brot li + li::before { content: "›"; margin-right: 8px; color: var(--wasser, #2cc4cb); }
+.fuss__brot .brot a { color: #d3e0ea; text-decoration: none; }
+.fuss__brot .brot a:hover { color: #fff; text-decoration: underline; }
+.fuss__brot + .fuss__unten { border-top: 0; padding-top: .4rem; }
