@@ -25,6 +25,8 @@ html { scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; overflow-x: clip; font-family: var(--schrift); font-size: 16.5px; line-height: 1.6; color: var(--text); background: #081a2c; -webkit-font-smoothing: antialiased; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p { margin: 0; }
+h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
 a { color: inherit; }
 .wrap { width: min(100% - 2 * var(--rand), var(--breite)); margin-inline: auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }

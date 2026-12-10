@@ -17,13 +17,13 @@
 .u-abschnitt p + p {margin-top: 14px;}
 .wahl__kopf {max-width: 44rem; margin-bottom: 36px;}
 .wahl {display: grid; grid-template-columns: 1fr 1fr; gap: 20px;}
-.wahl__karte {position: relative; padding: 30px 30px 28px; border-radius: 22px; background: #fff; border: 1px solid var(--linie);}
+.wahl__karte {position: relative; padding: 30px 30px 28px; border-radius: 22px; background: #fff; border: 1px solid var(--linie); display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0;}
 .wahl__karte--hell {background: var(--tief); color: #fff; border-color: var(--tief);}
-.wahl__karte h3 {font-size: 24px; font-weight: 800; line-height: 1.15; color: var(--tief); margin: 14px 0 10px;}
+.wahl__karte h3 {font-size: 24px; font-weight: 800; line-height: 1.15; color: var(--tief); margin: 14px 0 10px; align-self: end;}
 .wahl__karte--hell h3 {color: #fff;}
 .wahl__karte > p {font-size: 16.5px; color: var(--grau);}
 .wahl__karte--hell > p {color: #c9d6ec;}
-.wahl__karte ul {list-style: none; margin: 18px 0 0; padding: 18px 0 0; border-top: 1px solid var(--linie); display: grid; gap: 8px;}
+.wahl__karte ul {list-style: none; margin: 18px 0 0; padding: 18px 0 0; border-top: 1px solid var(--linie); display: grid; gap: 8px; align-content: start;}
 .wahl__karte--hell ul {border-top-color: rgba(255,255,255,.15);}
 .wahl__karte li {position: relative; padding-left: 26px; font-weight: 600; font-size: 15.5px; color: var(--tief);}
 .wahl__karte--hell li {color: #fff;}
