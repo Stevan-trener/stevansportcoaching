@@ -32,3 +32,7 @@ Datoteku odmah dodaj u `sitemap.xml` (s hreflang parom ako postoji) i u footer b
 ## Rad
 
 Commit po grupi, izvještaj, pa čekaj "dalje". Push samo na izričit "push".
+
+## Stanje
+
+Sadržaj sajta na `main` je stanje iz `d83c744`: čisti URL-ovi, linkovi od korijena, njemačka stranica za odrasle postoji, srpske još nema. Popis je u `_pakete/STANJE.md`. Stare promptove u `_pakete/stevan-cursor-odrasli/` i `_pakete/stevan-cursor-ritam/` ne ponavljaj. Kad stigne zadatak, paket je `_pakete/stevan-cursor-sr-odrasli/`.
