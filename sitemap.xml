@@ -20,8 +20,17 @@
     <loc>https://stevansportcoaching.de/kinderschwimmkurs-ingolstadt</loc>
     <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/kinderschwimmkurs-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/kurs-plivanja-za-decu-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/kinderschwimmkurs-ingolstadt"/>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stevansportcoaching.de/sr/kurs-plivanja-za-decu-ingolstadt</loc>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/kinderschwimmkurs-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/kurs-plivanja-za-decu-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/kinderschwimmkurs-ingolstadt"/>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stevansportcoaching.de/schwimmkurs-erwachsene-ingolstadt</loc>
@@ -33,7 +42,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/kurs-plivanja-za-odrasle-ingolstadt</loc>
-    <lastmod>2026-12-11T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/schwimmkurs-erwachsene-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/kurs-plivanja-za-odrasle-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/schwimmkurs-erwachsene-ingolstadt"/>
@@ -49,7 +58,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/o-meni</loc>
-    <lastmod>2026-12-11T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/ueber-mich"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/o-meni"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/ueber-mich"/>
@@ -65,7 +74,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/usluge</loc>
-    <lastmod>2026-12-11T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/leistungen"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/usluge"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/leistungen"/>
@@ -81,7 +90,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/galerija</loc>
-    <lastmod>2026-12-11T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/galerie"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/galerija"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/galerie"/>
@@ -97,7 +106,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/kontakt</loc>
-    <lastmod>2026-12-11T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/kontakt"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/kontakt"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/kontakt"/>
@@ -113,7 +122,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/impressum</loc>
-    <lastmod>2026-12-11T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/impressum"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/impressum"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/impressum"/>
@@ -129,7 +138,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/zastita-podataka</loc>
-    <lastmod>2026-12-11T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/datenschutz"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/zastita-podataka"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/datenschutz"/>
@@ -145,7 +154,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/uslovi-prijave</loc>
-    <lastmod>2026-12-11T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/teilnahmebedingungen"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/uslovi-prijave"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/teilnahmebedingungen"/>
