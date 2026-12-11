@@ -224,6 +224,7 @@ h2 .leicht { display: block; font-weight: 500; font-stretch: 85%; color: var(--g
 .wege a:hover { background: rgba(255,255,255,.1); transform: translateX(4px); }
 .wege i { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: rgba(11,34,56,.35); color: var(--wasser); }
 .wege svg { width: 20px; height: 20px; }
+.wege span { min-width: 0; overflow-wrap: anywhere; }
 .wege small { display: block; color: #b9cddb; font-weight: 400; font-size: 13px; }
 .formular { position: relative; display: grid; gap: 14px; padding: clamp(24px, 3.5vw, 40px); border-radius: 20px; background: #fff; color: var(--text); }
 .formular h3 { font-size: 22px; font-weight: 750; color: var(--tief); margin-bottom: 4px; }
@@ -310,7 +311,7 @@ h2 .leicht { display: block; font-weight: 500; font-stretch: 85%; color: var(--g
   .unter a:hover { background: rgba(255,255,255,.06); }
   .sprache { align-self: flex-start; margin: 22px 0; }
   .kopf .nav .btn { min-height: 54px; }
-  .ueber, .zwei, .kontakt { grid-template-columns: 1fr; }
+  .ueber, .zwei, .kontakt { grid-template-columns: minmax(0, 1fr); }
   .ueber__bild { max-width: 440px; order: -1; }
 }
 @media (max-width: 640px) {
