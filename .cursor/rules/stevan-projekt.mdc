@@ -28,6 +28,7 @@ Datoteku odmah dodaj u `sitemap.xml` (s hreflang parom ako postoji) i u footer b
 
 - Kad se promijeni `home.css`, `style.css`, `unterseite.css` ili `home.js`, podigni `?v=` na svim stranicama koje tu datoteku učitavaju.
 - Radni paketi, promptovi i reference idu samo u `_pakete/` (gitignored), nikad u repo.
+- Trenutno stanje projekta je u `_pakete/STANJE.md`. Pročitaj ga prije rada i ažuriraj ga kad zadatak završi. U ova pravila ne upisuj stanje.
 
 ## Rad
 
