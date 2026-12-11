@@ -1,0 +1,34 @@
+---
+description: Pravila za stevansportcoaching.de
+alwaysApply: true
+---
+
+# Stevan Sport Coaching
+
+Statički sajt. Njemačke stranice su u korijenu, srpske u `sr/`.
+
+## URL-ovi
+
+- Nikad `.html` u linkovima. Datoteka ostaje `x.html`, adresa je `/x`.
+- Interni linkovi uvijek od korijena: `/kontakt`, `/sr/kontakt`, `/sr`, `/`. Nikad `./`, `../` ni relativno (`kontakt`).
+- Bez kose crte na kraju, osim `/`. Ni prije `?` ili `#`: `/sr?leistung=privat#anfrage`, ne `/sr/?leistung=...`. Njemačka početna s upitom je `/?leistung=privat#anfrage`.
+- Canonical, hreflang, og:url, JSON-LD i sitemap su puni URL `https://stevansportcoaching.de/...`, bez kose crte na kraju. Jedina iznimka je njemačka početna `https://stevansportcoaching.de/`. Srpska početna je `https://stevansportcoaching.de/sr`.
+
+## Nova stranica
+
+Datoteku odmah dodaj u `sitemap.xml` (s hreflang parom ako postoji) i u footer brotkrumen.
+
+## Sadržaj
+
+- FAQPage JSON-LD mora doslovno odgovarati vidljivim pitanjima i odgovorima.
+- Tekst: bez crtica `–`, bez cijena, bez "keine dummen Fragen". Mijenjaj duljinu rečenica. Iste utješne fraze ("ganz normal", "völlig okay", "keine Sorge") najviše jednom po stranici, istu riječ najviše 2 puta po stranici. Bez izmišljenih citata i detalja.
+- Masaža se ne radi kod klijenta kući.
+
+## Cache i paketi
+
+- Kad se promijeni `home.css`, `style.css`, `unterseite.css` ili `home.js`, podigni `?v=` na svim stranicama koje tu datoteku učitavaju.
+- Radni paketi, promptovi i reference idu samo u `_pakete/` (gitignored), nikad u repo.
+
+## Rad
+
+Commit po grupi, izvještaj, pa čekaj "dalje". Push samo na izričit "push".
