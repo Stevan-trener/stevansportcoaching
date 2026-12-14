@@ -192,4 +192,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/personal-trainer-ingolstadt"/>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://stevansportcoaching.de/kinderturnen-ingolstadt</loc>
+    <lastmod>2026-12-14T12:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/kinderturnen-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/gimnastika-za-decu-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/kinderturnen-ingolstadt"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stevansportcoaching.de/sr/gimnastika-za-decu-ingolstadt</loc>
+    <lastmod>2026-12-14T12:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/kinderturnen-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/gimnastika-za-decu-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/kinderturnen-ingolstadt"/>
+    <priority>0.8</priority>
+  </url>
 </urlset>
