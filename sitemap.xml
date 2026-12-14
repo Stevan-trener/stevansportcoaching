@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/schwimmkurs-erwachsene-ingolstadt</loc>
-    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-15T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/schwimmkurs-erwachsene-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/kurs-plivanja-za-odrasle-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/schwimmkurs-erwachsene-ingolstadt"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://stevansportcoaching.de/sr/kurs-plivanja-za-odrasle-ingolstadt</loc>
-    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-15T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/schwimmkurs-erwachsene-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/kurs-plivanja-za-odrasle-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/schwimmkurs-erwachsene-ingolstadt"/>
@@ -206,6 +206,22 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/kinderturnen-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/gimnastika-za-decu-ingolstadt"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/kinderturnen-ingolstadt"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stevansportcoaching.de/privater-schwimmunterricht-ingolstadt</loc>
+    <lastmod>2026-12-15T12:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/privater-schwimmunterricht-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/privatni-casovi-plivanja-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/privater-schwimmunterricht-ingolstadt"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stevansportcoaching.de/sr/privatni-casovi-plivanja-ingolstadt</loc>
+    <lastmod>2026-12-15T12:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/privater-schwimmunterricht-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/privatni-casovi-plivanja-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/privater-schwimmunterricht-ingolstadt"/>
     <priority>0.8</priority>
   </url>
 </urlset>
