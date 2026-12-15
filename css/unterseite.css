@@ -223,3 +223,13 @@
 }
 .s-weiss .s-quali span {color: var(--tief); font-weight: 600;}
 .s-weiss .s-quali svg {background: #e3f6f7; color: #1c8a92;}
+
+/* Kontaktseite */
+.k-kopf {padding-top: clamp(104px, 12vw, 160px);}
+.k-kopf h1 {color: #fff; font-stretch: 68%; font-weight: 850; line-height: .94; letter-spacing: -.005em; font-size: clamp(46px, 6.6vw, 92px); text-wrap: balance;}
+.k-kopf .kontakt__text > p {text-wrap: pretty;}
+.k-kopf .kontakt__text > .k-post {font-size: 15px; color: #b9cddb; margin-top: 22px;}
+.ablauf--3 {grid-template-columns: repeat(3, 1fr);}
+.ablauf--3::before {right: calc((100% - 36px) / 3 - 26px);}
+@media (max-width: 1060px) {.ablauf--3 {grid-template-columns: 1fr 1fr 1fr;} .ablauf--3::before {display: block;}}
+@media (max-width: 700px) {.ablauf--3 {grid-template-columns: 1fr;} .ablauf--3::before {display: none;}}
