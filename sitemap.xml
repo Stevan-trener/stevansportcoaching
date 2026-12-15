@@ -224,4 +224,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/privater-schwimmunterricht-ingolstadt"/>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://stevansportcoaching.de/wellnessmassage-ingolstadt</loc>
+    <lastmod>2026-12-15T12:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/wellnessmassage-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/masaza-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/wellnessmassage-ingolstadt"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stevansportcoaching.de/sr/masaza-ingolstadt</loc>
+    <lastmod>2026-12-15T12:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/wellnessmassage-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/masaza-ingolstadt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/wellnessmassage-ingolstadt"/>
+    <priority>0.6</priority>
+  </url>
 </urlset>
