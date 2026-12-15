@@ -233,3 +233,30 @@
 .ablauf--3::before {right: calc((100% - 36px) / 3 - 26px);}
 @media (max-width: 1060px) {.ablauf--3 {grid-template-columns: 1fr 1fr 1fr;} .ablauf--3::before {display: block;}}
 @media (max-width: 700px) {.ablauf--3 {grid-template-columns: 1fr;} .ablauf--3::before {display: none;}}
+
+/* Leistungen: Angebotskarten */
+.l-gruppe + .l-gruppe {margin-top: clamp(56px, 7vw, 88px);}
+.l-gruppe > p {max-width: 62ch; margin-top: 12px; color: var(--grau); font-size: 17px; line-height: 1.6;}
+.l-karten {display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; list-style: none; margin: 30px 0 0; padding: 0;}
+.l-karten--3 {grid-template-columns: repeat(3, 1fr);}
+.l-karten > li {display: flex;}
+.l-karte {flex: 1; position: relative; display: flex; flex-direction: column; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 1px 0 rgba(11,34,56,.06), 0 18px 36px -30px rgba(11,34,56,.55); transition: transform .3s var(--ease), box-shadow .3s var(--ease);}
+.l-karte:hover, .l-karte:focus-within {transform: translateY(-4px); box-shadow: 0 1px 0 rgba(11,34,56,.06), 0 26px 44px -28px rgba(11,34,56,.6);}
+.l-karte__bild {aspect-ratio: 4 / 3; overflow: hidden; background: #dbe8ef;}
+.l-karte__bild img {width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s var(--ease);}
+.l-karte:hover .l-karte__bild img {transform: scale(1.04);}
+.l-karte__text {display: flex; flex-direction: column; flex: 1; padding: 20px 20px 22px;}
+.l-karte h3 {font-size: 20px; font-weight: 800; line-height: 1.2; color: var(--tief); margin-bottom: 8px; text-wrap: balance;}
+.l-karte p {font-size: 15.5px; line-height: 1.6; color: var(--grau); margin-bottom: 14px; text-wrap: pretty;}
+.l-daten {display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0 0 18px;}
+.l-daten li {font-size: 13.5px; font-weight: 650; line-height: 1.3; color: #17656c; background: #e3f4f5; padding: 5px 10px; border-radius: 8px;}
+.l-links {margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;}
+.l-mehr {font-weight: 800; font-size: 15.5px; color: var(--tief); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: #28b8bf;}
+.l-mehr::after {content: ""; position: absolute; inset: 0;}
+.l-anfrage {position: relative; z-index: 1; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 14.5px; color: var(--tief); padding: 0 16px; border-radius: 10px; border: 1.5px solid #c9d6df; text-decoration: none; transition: background .2s, border-color .2s, color .2s;}
+.l-anfrage:hover {background: var(--tief); border-color: var(--tief); color: #fff;}
+.l-mehr:focus-visible, .l-anfrage:focus-visible {outline: 3px solid #28b8bf; outline-offset: 3px;}
+@media (max-width: 1100px) {.l-karten {grid-template-columns: 1fr 1fr;}}
+@media (max-width: 900px) {.l-karten--3 {grid-template-columns: 1fr 1fr;} .l-karten--3 > li:last-child {grid-column: 1 / -1;} .l-karten--3 > li:last-child .l-karte__bild {aspect-ratio: 16 / 7;}}
+@media (max-width: 640px) {.l-karten, .l-karten--3 {grid-template-columns: 1fr;} .l-karte__bild, .l-karten--3 > li:last-child .l-karte__bild {aspect-ratio: 16 / 10;}}
+@media (prefers-reduced-motion: reduce) {.l-karte, .l-karte__bild img {transition: none;} .l-karte:hover {transform: none;} .l-karte:hover .l-karte__bild img {transform: none;}}
