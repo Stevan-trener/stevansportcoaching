@@ -33,7 +33,7 @@
 .karte-mreza { list-style: none; margin: 30px 0 0; padding: 0; display: grid; gap: 16px; }
 .karte-mreza--4 { grid-template-columns: repeat(4, 1fr); }
 .karte-mreza--3 { grid-template-columns: repeat(3, 1fr); }
-.karte-mreza li { background: #fff; border-radius: 18px; box-shadow: 0 20px 40px -28px rgba(11,34,56,.4); padding: 24px 18px; }
+.karte-mreza li { background: #fff; border-radius: 18px; box-shadow: 0 20px 40px -28px rgba(11,34,56,.4); padding: 24px 18px; min-width: 0; }
 .karte-mreza .broj { display: block; font-stretch: 75%; font-weight: 850; font-size: clamp(32px, 3.4vw, 44px); line-height: 1; color: rgb(40, 184, 191); margin-bottom: 12px; }
 .karte-mreza h3 { font-size: 19px; font-weight: 800; color: var(--tief); margin: 0 0 6px; }
 .karte-mreza p { max-width: none; font-size: 16px; margin: 0; }
@@ -44,7 +44,7 @@
 @media (max-width: 640px) {
   .karte-mreza--3 { grid-template-columns: 1fr; }
 }
-@media (max-width: 420px) {
+@media (max-width: 560px) {
   .karte-mreza--4 { grid-template-columns: 1fr; }
 }
 </style>
