@@ -182,6 +182,12 @@ h2 .leicht { display: block; font-weight: 500; font-stretch: 85%; color: var(--g
 .kachel:hover a { background: var(--tief); border-color: var(--tief); color: #fff; }
 .kachel a::after { content: ""; position: absolute; inset: 0; }
 .kachel p { margin-bottom: 14px; }
+.kachel h3 a { display: inline; width: auto; height: auto; margin: 0; border: 0; border-radius: 4px; background: none; color: inherit; text-decoration: none; transition: none; }
+.kachel:hover h3 a { background: none; color: inherit; }
+.kachel h3 a:focus-visible { outline: 2px solid #28b8bf; outline-offset: 4px; }
+.kachel__pfeil { align-self: flex-end; margin-top: auto; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid #c9d6df; color: var(--tief); transition: background .25s, border-color .25s, color .25s; }
+.kachel__pfeil svg { width: 16px; height: 16px; }
+.kachel:hover .kachel__pfeil { background: var(--tief); border-color: var(--tief); color: #fff; }
 @media (max-width: 1060px) { .angebot { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .kacheln { grid-template-columns: 1fr; } .angebot__foto { min-height: 420px; } }
 
