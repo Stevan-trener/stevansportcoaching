@@ -145,22 +145,6 @@
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://stevansportcoaching.de/teilnahmebedingungen</loc>
-    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/teilnahmebedingungen"/>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/uslovi-prijave"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/teilnahmebedingungen"/>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://stevansportcoaching.de/sr/uslovi-prijave</loc>
-    <lastmod>2026-12-12T12:00:00+01:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/teilnahmebedingungen"/>
-    <xhtml:link rel="alternate" hreflang="sr" href="https://stevansportcoaching.de/sr/uslovi-prijave"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://stevansportcoaching.de/teilnahmebedingungen"/>
-    <priority>0.2</priority>
-  </url>
-  <url>
     <loc>https://stevansportcoaching.de/personal-trainer-ingolstadt</loc>
     <lastmod>2026-12-14T12:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stevansportcoaching.de/personal-trainer-ingolstadt"/>
