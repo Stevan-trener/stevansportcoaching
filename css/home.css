@@ -188,6 +188,7 @@ h2 .leicht { display: block; font-weight: 500; font-stretch: 85%; color: var(--g
 .kachel__pfeil { align-self: flex-end; margin-top: auto; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid #c9d6df; color: var(--tief); transition: background .25s, border-color .25s, color .25s; }
 .kachel__pfeil svg { width: 16px; height: 16px; }
 .kachel:hover .kachel__pfeil { background: var(--tief); border-color: var(--tief); color: #fff; }
+.kachel:has(h3 a:focus-visible) .kachel__pfeil { background: var(--tief); border-color: var(--tief); color: #fff; }
 @media (max-width: 1060px) { .angebot { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .kacheln { grid-template-columns: 1fr; } .angebot__foto { min-height: 420px; } }
 

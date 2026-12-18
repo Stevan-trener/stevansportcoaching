@@ -172,7 +172,8 @@
     });
   }
   if (document.querySelector(".kacheln")) {
-    gsap.from(".kachel", { y: 30, opacity: 0, duration: 0.7, ease: "power2.out", stagger: 0.06, scrollTrigger: { trigger: ".kacheln", start: "top 85%" } });
+    gsap.set(".kachel", { transition: "none" });
+    gsap.from(".kachel", { y: 30, opacity: 0, duration: 0.7, ease: "power2.out", stagger: 0.06, clearProps: "all", scrollTrigger: { trigger: ".kacheln", start: "top 85%" } });
   }
   if (document.querySelector(".ueber")) {
     gsap.from(".ueber__bild img", { y: 30, opacity: 0, duration: 1, ease: "power2.out", scrollTrigger: { trigger: ".ueber", start: "top 80%" } });
